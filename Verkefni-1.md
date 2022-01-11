@@ -20,11 +20,11 @@ Viðnámið er merkt upp á 100K Ω (ohm).
 
 `Fáðu rauða LED peru til að loga á brauðbretti með einu 220 ohm viðnámi og 5V aflgjafa (Arduino) raðtengdri lokaðri rás.`
 
-![hvít pera í 5v afli yfir Arduino við 220 Ω viðnám](https://github.com/rbwldrf/VESM1_22/blob/d54b69f8abff5b25e286706d5dd09f6129eab136/IMG_20220107_131918__01.jpg)
+![LED pera í 5v afli yfir Arduino við 220 Ω viðnám](https://github.com/rbwldrf/VESM1_22/blob/f1e258944b5bdc424724017279cc330ace191364/IMG_20220111_021508.jpg)
 
 `Prófaðu að skipta út viðnáminu í rásinni fyrir eitthvað annað, er einhver munur á birtunni?`
 
-![hvít pera í 5v afli yfir Arduino við 1K Ω viðnám](https://github.com/rbwldrf/VESM1_22/blob/34019cbd81a56b26d2586c9060ea13acad59452b/IMG_20220107_132318__01.jpg)
+![LED pera í 5v afli yfir Arduino við 1K Ω viðnám](https://github.com/rbwldrf/VESM1_22/blob/121a76a8b56deed3e3639582bd4c0763af24d282/IMG_20220111_021825.jpg)
 
 Birtan í perunni lækkar þegar notað er hærra viðnám.
 
