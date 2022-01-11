@@ -47,3 +47,15 @@ Birtan í perunni lækkar þegar notað er hærra viðnám.
 Hér fyrir neðan er myndband þar sem ég sprengi LED peru:
 
 [![LED sprenging](http://img.youtube.com/vi/9pDvXRAkYak/0.jpg)](https://youtu.be/9pDvXRAkYak "LED sprenging")
+
+## 4. LED Datasheet
+
+`Hversu björt getur LED orðið (mcd)?`
+
+Undir venjulegum kringumstæðum nær þetta LED ljós allt að 250 millicandelum.
+
+`Hver eru hitaþolmörk LED?`
+
+Hitamörk þessa LED-ljóss er uþb. 85°C.
+
+## 5.
