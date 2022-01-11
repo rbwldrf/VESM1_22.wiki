@@ -26,7 +26,7 @@ Viðnámið er merkt upp á 100K Ω (ohm).
 
 ![hvít pera í 5v afli yfir Arduino við 1K Ω viðnám](https://github.com/rbwldrf/VESM1_22/blob/34019cbd81a56b26d2586c9060ea13acad59452b/IMG_20220107_132318__01.jpg)
 
-Birtan í perunni þegar notað er hærra viðnám.
+Birtan í perunni lækkar þegar notað er hærra viðnám.
 
 ## 3. LED og mismunandi viðnám
 
@@ -38,4 +38,4 @@ Birtan í perunni þegar notað er hærra viðnám.
 
 Hér fyrir neðan er myndband þar sem ég sprengi LED peru
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/9pDvXRAkYak/0.jpg)](https://youtu.be/9pDvXRAkYak "LED sprenging")
+[![LED sprenging](http://img.youtube.com/vi/9pDvXRAkYak/0.jpg)](https://youtu.be/9pDvXRAkYak "LED sprenging")
