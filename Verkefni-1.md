@@ -69,8 +69,9 @@ I = V / R
 5v / 220k = 0.0227 = ~220 Ω (ohm).
 
 
-## 10.
+## 10. Takki og LED
 
+`Settu upp rás með push switch button sem kveikir á LED peru.`
 
 [![push switch](http://img.youtube.com/vi/FIvfDCOYRWo/0.jpg)](https://youtu.be/FIvfDCOYRWo "push switch")
 
