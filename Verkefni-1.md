@@ -36,6 +36,6 @@ Birtan í perunni lækkar þegar notað er hærra viðnám.
 
 `Sprengdu eina glæra LED frá kennara`
 
-Hér fyrir neðan er myndband þar sem ég sprengi LED peru
+Hér fyrir neðan er myndband þar sem ég sprengi LED peru:
 
 [![LED sprenging](http://img.youtube.com/vi/9pDvXRAkYak/0.jpg)](https://youtu.be/9pDvXRAkYak "LED sprenging")
