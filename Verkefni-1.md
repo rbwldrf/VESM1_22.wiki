@@ -34,6 +34,10 @@ Birtan í perunni lækkar þegar notað er hærra viðnám.
 
 ![blátt og rautt LED](https://github.com/rbwldrf/VESM1_22/blob/f710076a4f767fdf12ea0c22a9be4f423f16c4b6/IMG_20220107_145705__01.jpg)
 
+`þrjár raðtengdar rásir með LED perum og mismunandi viðnámi.`
+
+![mismunandi viðnám](https://github.com/rbwldrf/VESM1_22/blob/46983eb3b8b90b5dfb6c65d7f0386f23b41e2691/IMG_20220111_022424__01.jpg)
+
 `mismunandi spennugjafa (3.3v og 5v)`
 
 ![mismunandi spenna](https://github.com/rbwldrf/VESM1_22/blob/a76e9f4261a5a76899f2fc9a20e25818dd4c0c55/IMG_20220111_020837__01.jpg)
