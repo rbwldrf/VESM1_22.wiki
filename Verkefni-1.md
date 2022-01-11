@@ -58,8 +58,6 @@ Undir venjulegum kringumstæðum nær þetta LED ljós allt að 250 millicandelu
 
 Hitamörk þessa LED-ljóss er uþb. 85°C.
 
-## 5. Spenna, Forward Voltage, og KVL lögmálið
-
 ## 9. Ohm's lögmálið í raðtengdri rafrás með viðnámi og LED.
 
 `Reiknaðu út strauminn í raðtengdri rás með V=5V, R=220K og rautt LED.`
