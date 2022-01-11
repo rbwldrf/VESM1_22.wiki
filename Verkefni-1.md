@@ -17,3 +17,6 @@ Brúnn jafngildir einum, svartur jafngildir núlli, og appelsínugulur jafngildi
 Viðnámið er merkt upp á 100K Ω (ohm).
 
 ## 2. Raðtengd lokuð rás
+
+`Fáðu rauða LED peru til að loga á brauðbretti með einu 220 ohm viðnámi og 5V aflgjafa (Arduino) raðtengdri lokaðri rás.`
+
