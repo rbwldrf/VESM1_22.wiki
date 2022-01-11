@@ -34,6 +34,8 @@ Birtan í perunni lækkar þegar notað er hærra viðnám.
 
 ![blátt og rautt LED](https://github.com/rbwldrf/VESM1_22/blob/f710076a4f767fdf12ea0c22a9be4f423f16c4b6/IMG_20220107_145705__01.jpg)
 
+`mismunandi spennugjafa (3.3v og 5v)`
+
 `Sprengdu eina glæra LED frá kennara`
 
 Hér fyrir neðan er myndband þar sem ég sprengi LED peru:
