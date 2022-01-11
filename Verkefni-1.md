@@ -36,6 +36,8 @@ Birtan í perunni lækkar þegar notað er hærra viðnám.
 
 `mismunandi spennugjafa (3.3v og 5v)`
 
+![mismunandi spenna](https://github.com/rbwldrf/VESM1_22/blob/a76e9f4261a5a76899f2fc9a20e25818dd4c0c55/IMG_20220111_020837__01.jpg)
+
 `Sprengdu eina glæra LED frá kennara`
 
 Hér fyrir neðan er myndband þar sem ég sprengi LED peru:
