@@ -64,7 +64,7 @@ Hitamörk þessa LED-ljóss er uþb. 85°C.
 
 I = V / R
 
-5v / 220k = 0.0227 = ~220 Ω (ohm).
+5v / 220k = 0.0227 = uþb. 220 Ω (ohm).
 
 
 ## 10. Takki og LED
