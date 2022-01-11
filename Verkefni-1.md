@@ -28,3 +28,12 @@ Viðnámið er merkt upp á 100K Ω (ohm).
 
 Birtan í perunni þegar notað er hærra viðnám.
 
+## 3. LED og mismunandi viðnám
+
+`bláa og rauða LED`
+
+![blátt og rautt LED](https://github.com/rbwldrf/VESM1_22/blob/f710076a4f767fdf12ea0c22a9be4f423f16c4b6/IMG_20220107_145705__01.jpg)
+
+`Sprengdu eina glæra LED frá kennara`
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/9pDvXRAkYak/0.jpg)](https://youtu.be/9pDvXRAkYak "LED sprenging")
