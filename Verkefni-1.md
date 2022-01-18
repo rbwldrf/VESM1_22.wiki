@@ -58,7 +58,7 @@ Spennufall í viðnámi er 6.2V.
 
 `Raðtengdu tvær rauðar LEDs með einu 220 ohm viðnámi og Arduino sem spennugjafa.`
 
-
+![raðtenging](https://github.com/rbwldrf/VESM1_22/blob/b9a1ecfeb49318731f2b9703058102675fc92be8/IMG_20220118_132018.jpg)
 
 ## 9. Ohm's lögmálið í raðtengdri rafrás með viðnámi og LED.
 
