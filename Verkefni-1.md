@@ -52,6 +52,8 @@ Spennufall í viðnámi er 6.2V.
 
 (4.6V * 1000 - 220 Ω * 9.4mA) / 1000 = ~2.73V.
 
+![spennufall í LED peru](https://github.com/rbwldrf/VESM1_22/blob/b6fb93b01713ba24491f4d2b39e86f06e8eadfbc/IMG_20220118_123305.jpg)
+
 2.8V
 
 
