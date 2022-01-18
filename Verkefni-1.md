@@ -28,27 +28,7 @@ Viðnámið er merkt upp á 100K Ω (ohm).
 
 Birtan í perunni lækkar þegar notað er hærra viðnám.
 
-## 3. LED og mismunandi viðnám
-
-`bláa og rauða LED`
-
-![blátt og rautt LED](https://github.com/rbwldrf/VESM1_22/blob/f710076a4f767fdf12ea0c22a9be4f423f16c4b6/IMG_20220107_145705__01.jpg)
-
-`þrjár raðtengdar rásir með LED perum og mismunandi viðnámi.`
-
-![mismunandi viðnám](https://github.com/rbwldrf/VESM1_22/blob/46983eb3b8b90b5dfb6c65d7f0386f23b41e2691/IMG_20220111_022424__01.jpg)
-
-`mismunandi spennugjafa (3.3v og 5v)`
-
-![mismunandi spenna](https://github.com/rbwldrf/VESM1_22/blob/a76e9f4261a5a76899f2fc9a20e25818dd4c0c55/IMG_20220111_020837__01.jpg)
-
-`Sprengdu eina glæra LED frá kennara`
-
-Hér fyrir neðan er myndband þar sem ég sprengi LED peru:
-
-[![LED sprenging](http://img.youtube.com/vi/9pDvXRAkYak/0.jpg)](https://youtu.be/9pDvXRAkYak "LED sprenging")
-
-## 4. LED Datasheet
+## 3. LED Datasheet
 
 `Hversu björt getur LED orðið (mcd)?`
 
@@ -57,6 +37,23 @@ Undir venjulegum kringumstæðum nær þetta LED ljós allt að 250 millicandelu
 `Hver eru hitaþolmörk LED?`
 
 Hitamörk þessa LED-ljóss er uþb. 85°C.
+
+## 4. Spenna, Forward Voltage og KVL lögmálið.
+
+`Með Arduino sem aflgjafa, 220 ohm viðnám og rauða LED peru. Ef Forward Voltage á rauðri LED (mv. 20mA straum.) er 1.8V hvert er spennufallið hjá viðnáminu?`
+
+(220 Ω * 20mA / 1000) = 4.4V
+
+4.4V + 1.8V = 6.2V
+
+Spennufall í viðnámi er 6.2V.
+
+`Notaðu mælir og mældu spennufallið yfir LED og viðnámi, stemmir það útfrá KVL?`
+
+(4.6V * 1000 - 220 Ω * 9.4mA) / 1000 = ~2.73V.
+
+2.8V
+
 
 ## 9. Ohm's lögmálið í raðtengdri rafrás með viðnámi og LED.
 
