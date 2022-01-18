@@ -52,9 +52,12 @@ Spennufall í viðnámi er 6.2V.
 
 (4.6V * 1000 - 220 Ω * 9.4mA) / 1000 = ~2.73V.
 
-![spennufall í LED peru](https://github.com/rbwldrf/VESM1_22/blob/b6fb93b01713ba24491f4d2b39e86f06e8eadfbc/IMG_20220118_123305.jpg)
+![spennufall í LED peru](https://github.com/rbwldrf/VESM1_22/blob/6375da498672b241d21f096414a2a897ba3b4457/IMG_20220118_123608.jpg)
 
-2.8V
+## 5. Raðtengd LEDs
+
+`Raðtengdu tvær rauðar LEDs með einu 220 ohm viðnámi og Arduino sem spennugjafa.`
+
 
 
 ## 9. Ohm's lögmálið í raðtengdri rafrás með viðnámi og LED.
