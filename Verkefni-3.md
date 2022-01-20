@@ -2,7 +2,7 @@
 
 `Settu upp lokaða rafrás með LED sem framkvæmir skammhlaup`
 
-
+[![push switch](http://img.youtube.com/vi/64wX-J6IfyA/0.jpg)](https://youtu.be/64wX-J6IfyA "push switch")
 
 ## 3. Hliðtengd rás og Ohm`s lögmálið
 
