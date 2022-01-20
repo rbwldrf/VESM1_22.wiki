@@ -2,7 +2,7 @@
 
 `Með Arduino sem aflgjafa, settu upp hliðtengda rás með tveimur greinum sem innihalda LED og sitthvort viðnámið R1=220 og R2=1K.`
 
-
+![hliðtengd LED rás](https://github.com/rbwldrf/VESM1_22/blob/main/IMG_20220120_085934.jpg)
 
 ## 5. Hliðtengd rás og fjöldi LEDs
 
