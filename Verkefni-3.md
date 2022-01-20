@@ -10,6 +10,16 @@ Myndband fyrir neðan:
 
 `Settu upp á brauðbretti hliðtengda rás með eitt 220 ohm viðnám í aðalgrein sem svo skiftist í tvær greinar með sitthvora rauða LED. Mældu spennufallið yfir viðnáminu og báðum LEDs.`
 
+![2.1](https://github.com/rbwldrf/VESM1_22/blob/d3785aac2d2a30a16613a0dad084090c9169b377/IMG_20220120_093141.jpg)
+
+Viðnám: 4.6V
+
+LED 1: 3.7V
+LED 2: 3.7V
+
+Mælt í 200 V AC
+
+`Settu upp hliðtengda rás sem skiftist í tvær greinar með sitthvora rauða LED og 220 ohm viðnám. Mældu spennufallið yfir báðu viðnámi og LEDs.`
 
 
 ## 3. Hliðtengd rás og Ohm`s lögmálið
