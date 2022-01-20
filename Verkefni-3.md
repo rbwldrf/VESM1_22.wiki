@@ -1,3 +1,9 @@
+## 1. Skammhlaup / Short Circuit
+
+`Settu upp lokaða rafrás með LED sem framkvæmir skammhlaup`
+
+
+
 ## 3. Hliðtengd rás og Ohm`s lögmálið
 
 `Með Arduino sem aflgjafa, settu upp hliðtengda rás með tveimur greinum sem innihalda LED og sitthvort viðnámið R1=220 og R2=1K.`
