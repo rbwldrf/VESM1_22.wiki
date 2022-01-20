@@ -2,6 +2,8 @@
 
 `Settu upp lokaða rafrás með LED sem framkvæmir skammhlaup`
 
+Myndband fyrir neðan:
+
 [![skammhlaup](http://img.youtube.com/vi/64wX-J6IfyA/0.jpg)](https://youtu.be/64wX-J6IfyA "skammhlaup")
 
 ## 2. Hliðtengd rás
